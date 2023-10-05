@@ -1,0 +1,1 @@
+If your portfolio allows it, you might hunt for [hot penny stocks today](https://pennystocksunited.com/hot-penny-stocks-today) that can provide excellent returns. To ensure that the investment is worthwhile, certain critical characteristics must be reviewed before investing in cheap stocks that typically trade below $5.
